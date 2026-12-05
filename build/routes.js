@@ -12022,6 +12022,81 @@ export default {
     "url": "snowpeak.com",
     "lang": "en"
   },
+  "stackoverflow": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "name": "Blog",
+        "url": "stackoverflow.blog",
+        "example": "/stackoverflow",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "description": "Full-text version of the official blog feed (<https://stackoverflow.blog/feed>), which only carries summaries. Includes the same posts, with podcast and video embeds. Fetches 20 posts by default; use the `limit` parameter for more.",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/",
+              "stackoverflow.blog/feed"
+            ],
+            "target": "/"
+          }
+        ],
+        "location": "index.tsx",
+        "module": () => import('@/routes/stackoverflow/index.tsx')
+      },
+      "/newsletter": {
+        "path": "/newsletter",
+        "name": "The Overflow Newsletter",
+        "url": "stackoverflow.blog/newsletter/",
+        "example": "/stackoverflow/newsletter",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "description": "Full issues of The Overflow, the weekly Stack Overflow newsletter: the editorial intro, stories from the blog, interesting questions and links from around the web.",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/newsletter/",
+              "stackoverflow.blog/newsletter/:slug"
+            ],
+            "target": "/newsletter"
+          }
+        ],
+        "location": "newsletter.tsx",
+        "module": () => import('@/routes/stackoverflow/newsletter.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Stack Overflow Blog",
+    "url": "stackoverflow.blog",
+    "lang": "en",
+    "description": "Essays, opinions, podcasts and the weekly newsletter from Stack Overflow."
+  },
   "tqyb": {
     "routes": {
       "/sncsyjxh": {
@@ -18682,6 +18757,95 @@ export default {
     "name": "每日赛车",
     "url": "www.romielf.com",
     "lang": "zh-CN"
+  },
+  "ruralindiaonline": {
+    "routes": {
+      "/articles": {
+        "path": "/articles",
+        "name": "Articles",
+        "url": "ruralindiaonline.org/articles",
+        "example": "/ruralindiaonline/articles",
+        "description": "The latest English stories from PARI, with the full article text, photographs with captions and embedded videos.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/articles"
+            ],
+            "target": "/articles"
+          }
+        ],
+        "view": 0,
+        "location": "articles.ts",
+        "module": () => import('@/routes/ruralindiaonline/articles.ts')
+      },
+      "/library/:section?": {
+        "path": "/library/:section?",
+        "name": "Library",
+        "url": "ruralindiaonline.org/library",
+        "example": "/ruralindiaonline/library/latest",
+        "parameters": {
+          "section": {
+            "description": "Section of the library home page",
+            "default": "latest",
+            "options": [
+              {
+                "value": "latest",
+                "label": "New to the Library"
+              },
+              {
+                "value": "featured",
+                "label": "Featured"
+              }
+            ]
+          }
+        },
+        "description": "Reports from the PARI Library home page: `latest` is the 'New to the Library' shelf and `featured` is the curated 'Featured' collection. Each item includes the cover, the report's credits, PARI's summary and highlights, and the PDF as an enclosure.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/library"
+            ],
+            "target": "/library/latest"
+          }
+        ],
+        "view": 0,
+        "location": "library.ts",
+        "module": () => import('@/routes/ruralindiaonline/library.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "People's Archive of Rural India",
+    "url": "ruralindiaonline.org",
+    "description": "PARI is a living journal and archive documenting the lives of everyday rural India through stories, photographs, videos and a free library of reports.",
+    "lang": "en"
   },
   "sctv": {
     "routes": {
@@ -34476,6 +34640,37 @@ export default {
     ],
     "lang": "zh-CN"
   },
+  "allenai": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "name": "Blog",
+        "url": "allenai.org/research",
+        "example": "/allenai/blog",
+        "categories": [
+          "programming"
+        ],
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "allenai.org/research",
+              "allenai.org/blog",
+              "allenai.org/rss.xml"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "location": "blog.ts",
+        "module": () => import('@/routes/allenai/blog.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Ai2",
+    "url": "allenai.org"
+  },
   "allpoetry": {
     "routes": {
       "/:order?": {
@@ -40532,95 +40727,6 @@ export default {
     "apiRoutes": {},
     "name": "北京无线电协会",
     "url": "www.bjwxdxh.org.cn",
-    "lang": "zh-CN"
-  },
-  "bjx": {
-    "routes": {
-      "/fd/:type": {
-        "path": "/fd/:type",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/bjx/fd/yw",
-        "parameters": {
-          "type": "文章分类，详见下表"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "风电",
-        "maintainers": [
-          "hualiong"
-        ],
-        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 数据 | 市场 | 企业 | 招标 | 技术 | 报道 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| yw   | zc   | sj   | sc   | mq   | zb   | js   | bd   |",
-        "location": "fd.ts",
-        "module": () => import('@/routes/bjx/fd.ts')
-      },
-      "/huanbao": {
-        "path": "/huanbao",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/bjx/huanbao",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "huanbao.bjx.com.cn/yw",
-              "huanbao.bjx.com.cn/"
-            ]
-          }
-        ],
-        "name": "环保要闻",
-        "maintainers": [
-          "zsimple"
-        ],
-        "url": "huanbao.bjx.com.cn/yw",
-        "location": "huanbao.ts",
-        "module": () => import('@/routes/bjx/huanbao.ts')
-      },
-      "/gf/:type": {
-        "path": "/gf/:type",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/bjx/gf/sc",
-        "parameters": {
-          "type": "分类，北极星光伏最后的`type`字段"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "光伏",
-        "maintainers": [
-          "Sxuet"
-        ],
-        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 市场行情 | 企业动态 | 独家观点 | 项目工程 | 招标采购 | 财经 | 国际行情 | 价格趋势 | 技术跟踪 |\n| ---- | ---- | -------- | -------- | -------- | -------- | -------- | ---- | -------- | -------- | -------- |\n| yw   | zc   | sc       | mq       | dj       | xm       | zb       | cj   | gj       | sj       | js       |",
-        "location": "types.ts",
-        "module": () => import('@/routes/bjx/types.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "北极星电力网",
-    "url": "www.bjx.com.cn",
     "lang": "zh-CN"
   },
   "blizzard": {
@@ -61221,6 +61327,38 @@ export default {
   },
   "fanxinzhui": {
     "routes": {
+      "/episodelist/:id": {
+        "path": "/episodelist/:id",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/fanxinzhui/episodelist/2698",
+        "parameters": {
+          "id": "剧集 ID，可在剧集详情页 URL 中获取（例如 https://www.fanxinzhui.com/rr/2698 中的 2698）"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": true,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.fanxinzhui.com/rr/:id"
+            ],
+            "target": "/episodelist/:id"
+          }
+        ],
+        "name": "剧集更新列表",
+        "maintainers": [
+          "dq19871123"
+        ],
+        "location": "episodelist.tsx",
+        "module": () => import('@/routes/fanxinzhui/episodelist.tsx')
+      },
       "/": {
         "path": "/",
         "name": "最近更新",
@@ -66438,6 +66576,42 @@ export default {
         ],
         "location": "news.ts",
         "module": () => import('@/routes/gq/news.ts')
+      },
+      "/tw/:category/:subcategory?": {
+        "path": "/tw/:category/:subcategory?",
+        "categories": [
+          "new-media"
+        ],
+        "view": 0,
+        "example": "/gq/tw/life/outdoor",
+        "parameters": {
+          "category": "Category, e.g., life",
+          "subcategory": "Subcategory, e.g., outdoor"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.gq.com.tw/:category/:subcategory?"
+            ],
+            "target": "/tw/:category/:subcategory?"
+          }
+        ],
+        "name": "台灣",
+        "maintainers": [
+          "johan456789"
+        ],
+        "description": "GQ 台灣 最新內容，可選擇類別與子類別",
+        "location": "tw/tw.ts",
+        "module": () => import('@/routes/gq/tw/tw.ts')
       }
     },
     "apiRoutes": {},
@@ -68851,6 +69025,133 @@ export default {
       "university"
     ],
     "lang": "zh-CN"
+  },
+  "hckrnews": {
+    "routes": {
+      "/:filter?": {
+        "path": "/:filter?",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "example": "/hckrnews/20",
+        "parameters": {
+          "filter": {
+            "description": "One of the site’s own views, default to `20`",
+            "default": "20",
+            "options": [
+              {
+                "value": "10",
+                "label": "top 10"
+              },
+              {
+                "value": "20",
+                "label": "top 20"
+              },
+              {
+                "value": "half",
+                "label": "top 50%"
+              },
+              {
+                "value": "homepage",
+                "label": "homepage"
+              },
+              {
+                "value": "all",
+                "label": "all"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hckrnews.com/"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "Top Stories",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "url": "hckrnews.com/",
+        "description": "Hacker News stories from today and the latest complete day (UTC), as shown on hckrnews.com with the selected view applied.\n\n- `10` / `20`: the day's 10 or 20 highest-scoring stories. The site scales this down for a partial day, so today's list grows through the day\n- `half`: the top 50% of the day's stories by points\n- `homepage`: stories that reached the Hacker News front page\n- `all`: every story of the day\n\nEach item links to the story and carries its points, comment count and Hacker News discussion link. Ask HN and other text posts include the post body.",
+        "location": "index.ts",
+        "module": () => import('@/routes/hckrnews/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "hckr news",
+    "url": "hckrnews.com",
+    "description": "An unofficial, alternative Hacker News interface that lists stories by the day they appeared, with top 10, top 20 and top 50% views.",
+    "lang": "en"
+  },
+  "hdmuseum": {
+    "routes": {
+      "/news/:type": {
+        "path": "/news/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/hdmuseum/news/notice",
+        "parameters": {
+          "type": "News type, supported values: `notice` (场馆公告), `dynamic` (馆内动态), `finance` (预决算公开)."
+        },
+        "name": "News",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.hdmuseum.cn/about/news/:type"
+            ],
+            "target": "/news/:type"
+          }
+        ],
+        "location": "news.ts",
+        "module": () => import('@/routes/hdmuseum/news.ts')
+      },
+      "/exhibition/:type": {
+        "path": "/exhibition/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/hdmuseum/exhibition/temporary",
+        "parameters": {
+          "type": "Exhibition type, supported values: `permanent` (常设展览), `temporary` (临时展览), `review` (特色展览), `online` (网上展厅)."
+        },
+        "name": "Exhibition",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.hdmuseum.cn/exhibition/:type"
+            ],
+            "target": "/exhibition/:type"
+          }
+        ],
+        "location": "exhibition.tsx",
+        "module": () => import('@/routes/hdmuseum/exhibition.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Handan Museum",
+    "url": "www.hdmuseum.cn",
+    "zh": {
+      "name": "邯郸市博物馆"
+    }
   },
   "hebeimuseum": {
     "routes": {
@@ -98795,6 +99096,37 @@ export default {
     "url": "oo-software.com",
     "lang": "en"
   },
+  "openclaw": {
+    "routes": {
+      "/releases": {
+        "path": "/releases",
+        "categories": [
+          "program-update"
+        ],
+        "example": "/openclaw/releases",
+        "url": "docs.openclaw.ai/releases",
+        "radar": [
+          {
+            "source": [
+              "docs.openclaw.ai/releases"
+            ],
+            "target": "/releases"
+          }
+        ],
+        "name": "Release Notes",
+        "maintainers": [
+          "xbot"
+        ],
+        "description": "Each entry includes the summary from the official release notes index and a link to the full notes.",
+        "location": "releases.ts",
+        "module": () => import('@/routes/openclaw/releases.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "OpenClaw",
+    "url": "docs.openclaw.ai",
+    "lang": "en"
+  },
   "openrice": {
     "routes": {
       "/:lang/hongkong/voting/top/:categoryKey": {
@@ -119117,6 +119449,61 @@ export default {
         "location": "category.ts",
         "module": () => import('@/routes/techcrunch/category.ts')
       },
+      "/home/:section?": {
+        "path": "/home/:section?",
+        "name": "Homepage Sections",
+        "url": "techcrunch.com/",
+        "example": "/techcrunch/home/most-popular",
+        "parameters": {
+          "section": {
+            "description": "Homepage section",
+            "default": "top-headlines",
+            "options": [
+              {
+                "value": "top-headlines",
+                "label": "Top Headlines"
+              },
+              {
+                "value": "most-popular",
+                "label": "Most Popular"
+              },
+              {
+                "value": "in-brief",
+                "label": "In Brief"
+              },
+              {
+                "value": "video",
+                "label": "Video"
+              }
+            ]
+          }
+        },
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "techcrunch.com/"
+            ],
+            "target": "/home/top-headlines"
+          }
+        ],
+        "description": "Full-text feeds for the curated sections of the TechCrunch homepage. `top-headlines` is the lead story package at the top of the page, including the Top Headlines list. For the latest posts use `/techcrunch/news`, and for topic sections such as AI or Startups use `/techcrunch/category/:categoryId`.",
+        "location": "home.ts",
+        "module": () => import('@/routes/techcrunch/home.ts')
+      },
       "/news": {
         "path": "/news",
         "categories": [
@@ -121028,6 +121415,40 @@ export default {
   },
   "tencent": {
     "routes": {
+      "/hunyuan/research/:lang?": {
+        "path": "/hunyuan/research/:lang?",
+        "name": "Hunyuan Research",
+        "zh": {
+          "name": "混元研究",
+          "description": "获取模型发布与研究文章全文，保留正文中的公式、表格、图片和音视频。默认中文，传入 `en` 切换英文。默认最多返回 20 篇，可通过通用参数 `limit` 请求最多 100 篇。",
+          "parameters": {
+            "lang": "语言：`zh`（默认）或 `en`。"
+          }
+        },
+        "description": "Full articles on model releases and research, including formulas, tables, images, audio, and videos. Defaults to Chinese; use `en` for English. Returns up to 20 articles by default; use the common `limit` parameter for up to 100 articles.",
+        "url": "hunyuan.tencent.com/research",
+        "example": "/tencent/hunyuan/research",
+        "parameters": {
+          "lang": "Language: `zh` (default) or `en`."
+        },
+        "categories": [
+          "programming"
+        ],
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "hunyuan.tencent.com/research",
+              "hunyuan.tencent.com/blog"
+            ],
+            "target": "/hunyuan/research"
+          }
+        ],
+        "location": "hunyuan-research.ts",
+        "module": () => import('@/routes/tencent/hunyuan-research.ts')
+      },
       "/pvp/newsindex/:type": {
         "path": "/pvp/newsindex/:type",
         "categories": [
@@ -127143,6 +127564,42 @@ export default {
     "apiRoutes": {},
     "name": "VICE",
     "url": "vice.com",
+    "lang": "en"
+  },
+  "videogameschronicle": {
+    "routes": {
+      "/latest": {
+        "path": "/latest",
+        "name": "Latest articles",
+        "example": "/videogameschronicle/latest",
+        "url": "www.videogameschronicle.com",
+        "categories": [
+          "game"
+        ],
+        "description": "Full articles from the official feed, including news, guides, reviews, and features.",
+        "zh": {
+          "name": "最新文章",
+          "description": "补全官方订阅中的游戏新闻、攻略、评测和专题正文。"
+        },
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.videogameschronicle.com/",
+              "www.videogameschronicle.com/feed/"
+            ],
+            "target": "/latest"
+          }
+        ],
+        "location": "latest.ts",
+        "module": () => import('@/routes/videogameschronicle/latest.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "VGC (Video Games Chronicle)",
+    "url": "videogameschronicle.com",
     "lang": "en"
   },
   "vimeo": {
@@ -141048,6 +141505,95 @@ export default {
     "apiRoutes": {},
     "name": "新京报",
     "url": "www.bjnews.com.cn",
+    "lang": "zh-CN"
+  },
+  "bjx": {
+    "routes": {
+      "/fd/:type": {
+        "path": "/fd/:type",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/bjx/fd/yw",
+        "parameters": {
+          "type": "文章分类，详见下表"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "风电",
+        "maintainers": [
+          "hualiong"
+        ],
+        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 数据 | 市场 | 企业 | 招标 | 技术 | 报道 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| yw   | zc   | sj   | sc   | mq   | zb   | js   | bd   |",
+        "location": "fd.ts",
+        "module": () => import('@/routes/bjx/fd.ts')
+      },
+      "/huanbao": {
+        "path": "/huanbao",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/bjx/huanbao",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "huanbao.bjx.com.cn/yw",
+              "huanbao.bjx.com.cn/"
+            ]
+          }
+        ],
+        "name": "环保要闻",
+        "maintainers": [
+          "zsimple"
+        ],
+        "url": "huanbao.bjx.com.cn/yw",
+        "location": "huanbao.ts",
+        "module": () => import('@/routes/bjx/huanbao.ts')
+      },
+      "/gf/:type": {
+        "path": "/gf/:type",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/bjx/gf/sc",
+        "parameters": {
+          "type": "分类，北极星光伏最后的`type`字段"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "光伏",
+        "maintainers": [
+          "Sxuet"
+        ],
+        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 市场行情 | 企业动态 | 独家观点 | 项目工程 | 招标采购 | 财经 | 国际行情 | 价格趋势 | 技术跟踪 |\n| ---- | ---- | -------- | -------- | -------- | -------- | -------- | ---- | -------- | -------- | -------- |\n| yw   | zc   | sc       | mq       | dj       | xm       | zb       | cj   | gj       | sj       | js       |",
+        "location": "types.ts",
+        "module": () => import('@/routes/bjx/types.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "北极星电力网",
+    "url": "www.bjx.com.cn",
     "lang": "zh-CN"
   },
   "bloomberg": {
@@ -170082,36 +170628,6 @@ export default {
   },
   "zhihu": {
     "routes": {
-      "/hot/:category?": {
-        "path": "/hot/:category?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/zhihu/hot",
-        "view": 0,
-        "features": {
-          "requireConfig": [
-            {
-              "name": "ZHIHU_COOKIES",
-              "description": "",
-              "optional": true
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "热榜",
-        "maintainers": [
-          "nczitzk",
-          "pseudoyu",
-          "DIYgod"
-        ],
-        "location": "hot.ts",
-        "module": () => import('@/routes/zhihu/hot.ts')
-      },
       "/bookstore/newest": {
         "path": "/bookstore/newest",
         "categories": [
@@ -170559,6 +171075,37 @@ export default {
         "url": "daily.zhihu.com/*",
         "location": "daily-section.ts",
         "module": () => import('@/routes/zhihu/daily-section.ts')
+      },
+      "/hot/:category?": {
+        "path": "/hot/:category?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/zhihu/hot",
+        "view": 0,
+        "features": {
+          "requireConfig": [
+            {
+              "name": "ZHIHU_COOKIES",
+              "description": "A complete `d_c0` and `__zse_ck` cookie pair enables signed requests for the top 3 answers. Otherwise only question excerpts are returned.",
+              "optional": true
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "热榜",
+        "maintainers": [
+          "nczitzk",
+          "pseudoyu",
+          "DIYgod"
+        ],
+        "description": "`ZHIHU_COOKIES` 同时包含 `d_c0` 和 `__zse_ck` 时，通过签名请求获取每题前 3 条默认排序的回答，不要求 `z_c0`，无需浏览器。未配置完整 Cookie 或回答请求失败时保留问题摘要。",
+        "location": "hot.ts",
+        "module": () => import('@/routes/zhihu/hot.ts')
       },
       "/posts/:usertype/:id": {
         "path": "/posts/:usertype/:id",

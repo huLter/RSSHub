@@ -3242,6 +3242,29 @@
       }
     ]
   },
+  "stackoverflow.blog": {
+    "_name": "Stack Overflow Blog",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/stackoverflow",
+        "source": [
+          "/",
+          "/feed"
+        ],
+        "target": "/stackoverflow/"
+      },
+      {
+        "title": "The Overflow Newsletter",
+        "docs": "https://docs.rsshub.app/routes/stackoverflow",
+        "source": [
+          "/newsletter/",
+          "/newsletter/:slug"
+        ],
+        "target": "/stackoverflow/newsletter"
+      }
+    ]
+  },
   "tqyb.com.cn": {
     "_name": "广东天气",
     "www": [
@@ -4841,6 +4864,27 @@
           "/newswire"
         ],
         "target": "/rockstargames/newswire"
+      }
+    ]
+  },
+  "ruralindiaonline.org": {
+    "_name": "People's Archive of Rural India",
+    ".": [
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/ruralindiaonline",
+        "source": [
+          "/articles"
+        ],
+        "target": "/ruralindiaonline/articles"
+      },
+      {
+        "title": "Library",
+        "docs": "https://docs.rsshub.app/routes/ruralindiaonline",
+        "source": [
+          "/library"
+        ],
+        "target": "/ruralindiaonline/library/latest"
       }
     ]
   },
@@ -11630,6 +11674,21 @@
       }
     ]
   },
+  "allenai.org": {
+    "_name": "Ai2",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/allenai",
+        "source": [
+          "/research",
+          "/blog",
+          "/rss.xml"
+        ],
+        "target": "/allenai/blog"
+      }
+    ]
+  },
   "ally.net.cn": {
     "_name": "艾莱资讯",
     "rail": [
@@ -13954,20 +14013,6 @@
           "/"
         ],
         "target": "/bjtu/gs/:type?"
-      }
-    ]
-  },
-  "bjx.com.cn": {
-    "_name": "北极星电力网",
-    "huanbao": [
-      {
-        "title": "环保要闻",
-        "docs": "https://docs.rsshub.app/routes/bjx",
-        "source": [
-          "/yw",
-          "/"
-        ],
-        "target": "/bjx/huanbao"
       }
     ]
   },
@@ -22318,6 +22363,16 @@
   },
   "fanxinzhui.com": {
     "_name": "追新番",
+    "www": [
+      {
+        "title": "剧集更新列表",
+        "docs": "https://docs.rsshub.app/routes/fanxinzhui",
+        "source": [
+          "/rr/:id"
+        ],
+        "target": "/fanxinzhui/episodelist/:id"
+      }
+    ],
     ".": [
       {
         "title": "最近更新",
@@ -24099,6 +24154,19 @@
       }
     ]
   },
+  "gq.com.tw": {
+    "_name": "GQ",
+    "www": [
+      {
+        "title": "台灣",
+        "docs": "https://docs.rsshub.app/routes/gq",
+        "source": [
+          "/:category/:subcategory"
+        ],
+        "target": "/gq/tw/:category/:subcategory?"
+      }
+    ]
+  },
   "grainoil.com.cn": {
     "_name": "国家粮油信息中心",
     "load": [
@@ -25230,6 +25298,40 @@
           "/djhd/djhd.htm"
         ],
         "target": "/hbut/scs/djhd"
+      }
+    ]
+  },
+  "hckrnews.com": {
+    "_name": "hckr news",
+    ".": [
+      {
+        "title": "Top Stories",
+        "docs": "https://docs.rsshub.app/routes/hckrnews",
+        "source": [
+          "/"
+        ],
+        "target": "/hckrnews/"
+      }
+    ]
+  },
+  "hdmuseum.cn": {
+    "_name": "Handan Museum",
+    "www": [
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/hdmuseum",
+        "source": [
+          "/about/news/:type"
+        ],
+        "target": "/hdmuseum/news/:type"
+      },
+      {
+        "title": "Exhibition",
+        "docs": "https://docs.rsshub.app/routes/hdmuseum",
+        "source": [
+          "/exhibition/:type"
+        ],
+        "target": "/hdmuseum/exhibition/:type"
       }
     ]
   },
@@ -38797,6 +38899,19 @@
       }
     ]
   },
+  "openclaw.ai": {
+    "_name": "OpenClaw",
+    "docs": [
+      {
+        "title": "Release Notes",
+        "docs": "https://docs.rsshub.app/routes/openclaw",
+        "source": [
+          "/releases"
+        ],
+        "target": "/openclaw/releases"
+      }
+    ]
+  },
   "ornl.gov": {
     "_name": "Oak Ridge National Laboratory",
     "www": [
@@ -46886,6 +47001,14 @@
     "_name": "TechCrunch",
     ".": [
       {
+        "title": "Homepage Sections",
+        "docs": "https://docs.rsshub.app/routes/techcrunch",
+        "source": [
+          "/"
+        ],
+        "target": "/techcrunch/home/top-headlines"
+      },
+      {
         "title": "News",
         "docs": "https://docs.rsshub.app/routes/techcrunch",
         "source": [
@@ -48521,6 +48644,17 @@
   },
   "tencent.com": {
     "_name": "腾讯",
+    "hunyuan": [
+      {
+        "title": "Hunyuan Research",
+        "docs": "https://docs.rsshub.app/routes/tencent",
+        "source": [
+          "/research",
+          "/blog"
+        ],
+        "target": "/tencent/hunyuan/research"
+      }
+    ],
     "cloud": [
       {
         "title": "开发者社区专栏",
@@ -50450,6 +50584,20 @@
           "/:language/tag/:topic"
         ],
         "target": "/vice/topic/:topic/:language"
+      }
+    ]
+  },
+  "videogameschronicle.com": {
+    "_name": "VGC (Video Games Chronicle)",
+    "www": [
+      {
+        "title": "Latest articles",
+        "docs": "https://docs.rsshub.app/routes/videogameschronicle",
+        "source": [
+          "/",
+          "/feed/"
+        ],
+        "target": "/videogameschronicle/latest"
       }
     ]
   },
@@ -53614,6 +53762,20 @@
           "/column/:column"
         ],
         "target": "/bjnews/column/:column"
+      }
+    ]
+  },
+  "bjx.com.cn": {
+    "_name": "北极星电力网",
+    "huanbao": [
+      {
+        "title": "环保要闻",
+        "docs": "https://docs.rsshub.app/routes/bjx",
+        "source": [
+          "/yw",
+          "/"
+        ],
+        "target": "/bjx/huanbao"
       }
     ]
   },
