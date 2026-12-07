@@ -194,9 +194,6 @@
   "/dblp/:field": [
     "ytno1"
   ],
-  "/dianping/user/:id": [
-    "pseudoyu"
-  ],
   "/dingshao/share/:shortId": [
     "TonyRL"
   ],
@@ -562,6 +559,9 @@
   ],
   "/deltaio/blog": [
     "RengarLee"
+  ],
+  "/dianping/user/:id": [
+    "pseudoyu"
   ],
   "/dockerhub/build/:owner/:image/:tag?": [
     "HenryQW"
@@ -1488,6 +1488,16 @@
   ],
   "/newslaundry/subscriber-only": [
     "Rjnishant530"
+  ],
+  "/nhentai/index/:key/:keyword/:mode?": [
+    "MegrezZhu",
+    "hoilc",
+    "pseudoyu"
+  ],
+  "/nhentai/search/:keyword/:mode?": [
+    "MegrezZhu",
+    "hoilc",
+    "pseudoyu"
   ],
   "/odaily/newsflash": [
     "nczitzk"
@@ -11925,16 +11935,6 @@
   ],
   "/nciae/xsxx": [
     "SunShinenny"
-  ],
-  "/nhentai/index/:key/:keyword/:mode?": [
-    "MegrezZhu",
-    "hoilc",
-    "pseudoyu"
-  ],
-  "/nhentai/search/:keyword/:mode?": [
-    "MegrezZhu",
-    "hoilc",
-    "pseudoyu"
   ],
   "/nintendo/eshop/jp": [
     "HFO4"
